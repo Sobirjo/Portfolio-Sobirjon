@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobirjon Toxirov | Red Team Operator</title>
+    <style>
+        :root {
+            --primary-red: #ff4d4d;
+            --bg-black: #0a0a0a;
+            --card-bg: #161616;
+            --text-gray: #cccccc;
+            --terminal-green: #00ff41;
+        }
+
+        body {
+            background-color: var(--bg-black);
+            color: white;
+            font-family: 'Courier New', Courier, monospace;
+            margin: 0;
+            line-height: 1.6;
+            scroll-behavior: smooth;
+        }
+
+        /* Header Section */
+        header {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.85)),
+                url('https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=2070');
+            background-size: cover;
+            background-position: center;
+            text-align: center;
+            border-bottom: 3px solid var(--primary-red);
+        }
+
+        .glitch {
+            font-size: clamp(2rem, 8vw, 4rem);
+            font-weight: bold;
+            text-transform: uppercase;
+            color: var(--primary-red);
+            letter-spacing: 5px;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: var(--terminal-green);
+            font-size: 1.2rem;
+            border-right: 2px solid var(--terminal-green);
+            white-space: nowrap;
+            overflow: hidden;
+            animation: typing 3.5s steps(40, end), blink-caret .75s step-end infinite;
+        }
+
+        /* Navigation */
+        nav {
+            background: #111;
+            padding: 1rem;
+            position: sticky;
+            top: 0;
+            border-bottom: 1px solid #333;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            z-index: 1000;
+        }
+
+        nav a {
+            color: var(--text-gray);
+            text-decoration: none;
+            text-transform: uppercase;
+            font-size: 0.8rem;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--primary-red);
+        }
+
+        /* Main Container */
+        .container {
+            max-width: 1200px;
+            margin: auto;
+            padding: 60px 20px;
+        }
+
+        .section-title {
+            color: var(--primary-red);
+            font-size: 2rem;
+            margin-bottom: 40px;
+            display: flex;
+            align-items: center;
+        }
+
+        .section-title::after {
+            content: "";
+            flex: 1;
+            height: 1px;
+            background: #333;
+            margin-left: 20px;
+        }
+
+        /* Info Grid */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            padding: 30px;
+            border: 1px solid #222;
+            position: relative;
+            transition: 0.4s ease;
+        }
+
+        .card:hover {
+            border-color: var(--primary-red);
+            box-shadow: 0 0 15px rgba(255, 77, 77, 0.2);
+        }
+
+        /* Image Styling */
+        .cert-img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 2px;
+            margin-bottom: 20px;
+            border: 1px solid #333;
+            filter: grayscale(30%);
+            transition: 0.5s;
+        }
+
+        .card:hover .cert-img {
+            filter: grayscale(0%);
+        }
+
+        /* List Items */
+        .info-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .info-list li {
+            padding: 10px 0;
+            border-bottom: 1px solid #222;
+            font-size: 0.95rem;
+        }
+
+        .info-list span {
+            color: var(--primary-red);
+            display: inline-block;
+            width: 150px;
+        }
+
+        /* Skills Tag */
+        .skill-tag {
+            display: inline-block;
+            background: #222;
+            color: var(--terminal-green);
+            padding: 5px 15px;
+            margin: 5px;
+            font-size: 0.8rem;
+            border: 1px solid var(--terminal-green);
+        }
+
+        /* Animations */
+        @keyframes typing {
+            from {
+                width: 0
+            }
+
+            to {
+                width: 100%
+            }
+        }
+
+        @keyframes blink-caret {
+
+            from,
+            to {
+                border-color: transparent
+            }
+
+            50% {
+                border-color: var(--terminal-green)
+            }
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            background: #050505;
+            color: #444;
+            font-size: 0.8rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="glitch">Sobirjon Toxirov</div>
+        <div class="subtitle">> Initialize Red Team Protocol_</div>
+    </header>
+
+    <nav>
+        <a href="#about">Profile</a>
+        <a href="#certs">Certifications</a>
+        <a href="#skills">Tech Stack</a>
+    </nav>
+
+    <main class="container">
+
+        <section id="about">
+            <h2 class="section-title">Personal Identity</h2>
+            <div class="grid">
+                <div class="card">
+                    <ul class="info-list">
+                        <li><span>Full Name:</span> Toxirov Sobirjon</li>
+                        <li><span>Date of Birth:</span> 13.06.2006</li>
+                        <li><span>Main Field:</span> Cybersecurity</li>
+                        <li><span>Specialization:</span> Red Team Analyst</li>
+                        <li><span>Education:</span> TUIT (TATU) & HAAD Academy</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3 style="color: var(--primary-red);">Executive Summary</h3>
+                    <p style="color: var(--text-gray);">
+                        Security researcher focused on offensive operations and vulnerability assessment.
+                        Dedicated to mastering the art of infiltration and defensive mitigation.
+                        Currently pursuing advanced studies at TUIT while actively practicing Red Team
+                        methodologies.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="certs" style="margin-top: 80px;">
+            <h2 class="section-title">Professional Training</h2>
+            <div class="grid">
+
+                <div class="card">
+                    <img src="WEB-RTA.Toxirov.png" alt="Certified Web Red Team Analyst" class="cert-img">
+                    <h3>WEB-RTA</h3>
+                    <p style="font-size: 0.85rem; color: var(--text-gray);">Certified Web Red Team Analyst. Focused on
+                        advanced web exploitation and post-exploitation techniques.</p>
+                </div>
+
+                <div class="card">
+                    <img src="CRTA.Toxirov.png" alt="Certified Red Team Analyst" class="cert-img">
+                    <h3>CRTA</h3>
+                    <p style="font-size: 0.85rem; color: var(--text-gray);">Certified Red Team Analyst. Expertise in
+                        network infrastructure, lateral movement, and AD environment attacks.</p>
+                </div>
+
+                <div class="card">
+                    <img src="CISCO.Toxirov.png" alt="Networking Basics" class="cert-img">
+                    <h3>Networking Basics</h3>
+                    <p style="font-size: 0.85rem; color: var(--text-gray);">Cisco Networking Academy. Solid foundation
+                        in network protocols, routing, and switching.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="skills" style="margin-top: 80px;">
+            <h2 class="section-title">Combat Arsenal</h2>
+            <div class="card" style="text-align: center;">
+                <div class="skill-tag">Web Pentesting</div>
+                <div class="skill-tag">Network Infiltration</div>
+                <div class="skill-tag">Active Directory Security</div>
+                <div class="skill-tag">Vulnerability Research</div>
+                <div class="skill-tag">Linux/Windows Hardening</div>
+                <div class="skill-tag">Bash & Python Scripting</div>
+                <div class="skill-tag">Burp Suite</div>
+                <div class="skill-tag">Metasploit Framework</div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>SYSTEM STATUS: SECURED | &copy; 2026 SOBIRJON TOXIROV</p>
+    </footer>
+
+</body>
+
+</html>
